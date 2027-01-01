@@ -1,0 +1,6 @@
+{
+  "name": "Vòng Quay May Mắn Lớp Học",
+  "description": "Trò chơi Vòng Quay May Mắn dành cho lớp học chạy offline 100% trong một file HTML duy nhất với Canvas, âm thanh Web Audio, hiệu ứng pháo giấy và 3 giao diện tùy chọn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
